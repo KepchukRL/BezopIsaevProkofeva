@@ -1,0 +1,20 @@
+.Box {
+    width: 1050px;
+    height: 60px;
+    border-radius: 15px;
+    background-color: #282828;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    color: white;
+    font-size: 16px;
+}
+.Photos{
+    display: flex;
+    gap: 35px;
+}
+.Photo{
+    width: 175px;
+    height: 175px;
+}

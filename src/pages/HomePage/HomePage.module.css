@@ -1,0 +1,19 @@
+* {
+
+    font-family: "Inter", sans-serif;
+}
+
+.home {
+    margin: 0 auto;
+    padding-top: 80px;
+    background-color: #222222;
+    display: flex;
+
+}
+
+.homeContOS {
+    margin: 0 auto;
+    width: 85vw;
+    display: flex;
+    gap: 80px;
+}

@@ -1,0 +1,33 @@
+.BoxStena{
+    width: 1050px;
+    height: 60px;
+    background-color: #282828;
+    color: white;
+    padding-left: 25px;
+    border-radius: 15px;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.contStena{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 60px;
+}
+
+.postAva{
+    width: 52px;
+    height: 52px;
+    border-radius: 52px;
+}
+
+.postImg{
+    width: 190px;
+    margin-top: 20px;
+}
+.Pers{
+    display: flex;
+    color: white;
+}

@@ -1,0 +1,162 @@
+.boxProfile {
+    background-color: #333333;
+    border-radius: 15px;
+    width: 520px;
+    height: 310px;
+}
+
+.contProfile {
+    width: 430px;
+    margin: 0 auto;
+    padding-top: 50px;
+}
+.osnProfile{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: white;
+    font-size: 14px;
+}
+.nameProfile{
+    font-size: 24px;
+}
+.osnInfoProfile{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.infoProfile{
+    display: flex;
+    gap: 20px;
+}
+
+.locate{
+    display: flex;
+    gap: 10px;
+}
+.podr{
+    display: flex;
+    gap: 10px;
+}
+
+.butProfile{
+    width: 430px;
+    margin: 0 auto;
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.butred{
+    width: 195px;
+    height: 35px;
+    background-color: #222222;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.but{
+    width: 80px;
+    height: 35px;
+    background-color: #222222;
+    color: white;
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+
+
+
+.editField {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 5px;
+}
+
+.editInput {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 2px 5px;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+.saveButton {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 2px 8px;
+  margin-right: 3px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.cancelButton {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 2px 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.editableText {
+  cursor: pointer;
+}
+
+.editableText:hover {
+  text-decoration: underline;
+}
+
+.roleBadge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.adminBadge {
+  background: #ff8f44;
+}
+
+.ownerBadge {
+  background: #db79a7;
+}
+
+.guestBadge {
+  background: #002d52;
+}
+
+.deleteButton {
+  background-color: #ff4444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.deleteButton:hover {
+  background-color: #cc0000;
+}
+
+.adminControls {
+  margin-top: 15px;
+  text-align: center;
+}

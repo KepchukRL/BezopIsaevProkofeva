@@ -1,0 +1,38 @@
+.boxHeader{
+    width: 100vw;
+    margin: 0 auto;
+    background-color: #333333;
+}
+
+.contHeader{
+    width: 85vw;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.searchHeader{
+    width: 170px;
+    height: 20px;
+    border-radius: 5px;
+    background-color: #e4e4e4;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+.searchTxtHeader{
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    color: #606060;
+}
+
+.logoutButton{
+    width: 66px;
+    height: 20px;
+    color: white;
+    background-color: #da2525;
+    border: 0px ;
+    border-radius: 8px;
+}
